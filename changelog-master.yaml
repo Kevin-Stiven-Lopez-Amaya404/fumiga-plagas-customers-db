@@ -2,5 +2,6 @@
 # La carpeta customers/ conserva su nombre: Liquibase identifica cada changeset por su ruta, y así no se re-ejecuta en bases ya migradas.
 databaseChangeLog:
   - include: { file: customers/001-schema.sql, relativeToChangelogFile: true }
+  - include: { file: customers/002-site-floor-plan.sql, relativeToChangelogFile: true }
   - include: { file: customers/900-seed-dev.sql, relativeToChangelogFile: true }
   - include: { file: customers/901-seed-dev-more-stations.sql, relativeToChangelogFile: true }
